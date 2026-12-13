@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="5"/>
+        <attribute name="authors" value="Bobomurod"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 09:32:41 "/>
+        <attribute name="created" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwOToyNzozOCAiOzMyMDg="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwOTozMjo0MSAiOzE7MzMwNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, sanoq" type="Integer" array="False" size=""/>
+            <assign variable="sanoq" expression="0"/>
+            <output expression="&quot;son kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <if expression="n%i==0">
+                    <then>
+                        <output expression="i" newline="True"/>
+                        <assign variable="sanoq" expression="sanoq+1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;jami bo'luvchilar&quot; &amp; &quot; &quot; &amp; sanoq" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

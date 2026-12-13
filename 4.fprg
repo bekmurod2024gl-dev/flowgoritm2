@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="4"/>
+        <attribute name="authors" value="Bobomurod"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 09:27:31 "/>
+        <attribute name="created" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwOToyMjoyNyAiOzMyMDE="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwOToyNzozMSAiOzE7MzMwOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, n, son, max, min" type="Integer" array="False" size=""/>
+            <output expression="&quot;nechta raqam kiritasiz&quot;" newline="True"/>
+            <input variable="n"/>
+            <input variable="son"/>
+            <assign variable="max" expression="son"/>
+            <assign variable="min" expression="son"/>
+            <for variable="i" start="2" end="n" direction="inc" step="1">
+                <input variable="son"/>
+            </for>
+            <if expression="son&gt;max">
+                <then>
+                    <assign variable="max" expression="son"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="son&lt;min">
+                <then>
+                    <assign variable="min" expression="son"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="&quot;eng katta son&quot; &amp; max" newline="True"/>
+            <output expression="&quot;eng kichkina son&quot; &amp; min" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
