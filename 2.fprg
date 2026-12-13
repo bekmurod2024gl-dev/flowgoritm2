@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="2"/>
+        <attribute name="authors" value="Bobomurod"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 08:35:51 "/>
+        <attribute name="created" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwODozNTo0MSAiOzMyMDA="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwODozNTo0NCAiOzE7Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwODoyNzowNiAiOzEuZnByZzs3MTU3"/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTEzOyIwODozNTo1MSAiOzE7MzMwOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="soni, narxi" type="Integer" array="False" size=""/>
+            <declare name="chegirma, jami, yakuniy" type="Real" array="False" size=""/>
+            <output expression="&quot;narxini kiriting&quot;" newline="True"/>
+            <input variable="narxi"/>
+            <output expression="&quot;soni&quot;" newline="True"/>
+            <input variable="soni"/>
+            <assign variable="jami" expression="soni*narxi"/>
+            <assign variable="chegirma" expression="jami*0.15"/>
+            <assign variable="yakuniy" expression="jami-chegirma"/>
+            <output expression="yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
