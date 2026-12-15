@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="6"/>
+        <attribute name="authors" value="Bobomurod"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 06:24:29 "/>
+        <attribute name="created" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE1OyIwNjoyMTo1NSAiOzMyMDA="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE1OyIwNjoyNDoyOSAiOzE7MzMxMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x1, y1, x2, y2" type="Integer" array="False" size=""/>
+            <input variable="x1"/>
+            <input variable="y1"/>
+            <input variable="x2"/>
+            <input variable="y2"/>
+            <if expression="x1 &gt;= 1 &amp;&amp; x1 &lt;= 8 &amp;&amp; y1 &gt;= 1 &amp;&amp; y1 &lt;= 8 &amp;&amp; x2 &gt;= 1 &amp;&amp; x2 &lt;= 8 &amp;&amp; y2 &gt;= 1 &amp;&amp; y2 &lt;= 8">
+                <then>
+                    <if expression="(x1 + y1) % 2 == (x2 + y2) % 2">
+                        <then>
+                            <output expression="&quot;Kataklarning rangi bir xil&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Kataklarning rangi har xil&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Koordinatalar 1 dan 8 gacha bo'lishi kerak!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
